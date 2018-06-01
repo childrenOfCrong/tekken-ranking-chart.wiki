@@ -5,4 +5,4 @@ Welcome to the tekken-ranking-chart wiki!
 
 ### template tag 
 
-{{}}안에 property 값을 지정해 놓고 받아 온 data랑 매칭해서 update를 한다. 
+`{{count}}` 안에 property 값을 지정해 놓고 받아 온 data랑 매칭해서 update를 한다. 
